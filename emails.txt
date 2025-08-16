@@ -1,0 +1,5 @@
+abc@gmail.com
+hello123!@gmail.com
+valid.email+filter@gmail.com
+john.doe@gmail.com
+tricky-email@gmail.com

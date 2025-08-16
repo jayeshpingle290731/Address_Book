@@ -1,0 +1,18 @@
+abc@gmail.com
+9876543210
+random text 123
+john.doe@outlook.com
+1234567890
+test_user@yahoo.com
+!@#$%^&*
+hello123!@gmail.com
+notAnEmail
+8765432109
++919876543210
+someone@rediffmail.com
+nope@invalid
+tricky-email@gmail.com
+9922334455
+text_with_numbers_1234
+another.user+filter@domain.co.in
+0000000000

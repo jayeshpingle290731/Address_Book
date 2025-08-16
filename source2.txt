@@ -1,0 +1,14 @@
+abc@gmail.com
+xyz@outlook.com
+hello123!@gmail.com
+random text 123
+test_user@yahoo.com
+**invalid@@gmail.com**
+valid.email+filter@gmail.com
+notAnEmail
+123456
+$$$%%%^^^
+john.doe@gmail.com
+someone@rediffmail.com
+nope@invalid
+tricky-email@gmail.com
